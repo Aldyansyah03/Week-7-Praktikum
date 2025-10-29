@@ -1,0 +1,113 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Nature — Semua Gunung</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">✦ Nature</h1>
+      <nav class="nav">
+        <a href="#" id="navHome">Beranda</a>
+        <a href="#" id="navArtikel">Artikel</a>
+        <a href="#kontak">Kontak</a>
+        <button id="btn-theme" class="btn-ghost" type="button" aria-pressed="false">🌗 Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- BERANDA -->
+    <section id="beranda">
+      <div class="hero">
+        <article>
+          <h2>Eksplorasi Gunung di Indonesia</h2>
+          <p>Temukan keindahan pegunungan nusantara — dari Bromo yang legendaris hingga Rinjani yang megah.</p>
+          <div class="cta">
+            <button id="btn-alert" class="btn">Cek Notifikasi</button>
+          </div>
+        </article>
+        <figure class="hero-img">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" alt="Pegunungan Hijau" />
+          <figcaption>Pemandangan pegunungan di pagi hari</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- LIST ARTIKEL -->
+    <section id="artikel" class="cards">
+      <article class="card" data-gunung="prau">
+        <h3>Gunung Prau</h3>
+        <p>Ramah pemula, sunrise & bukit “Teletubbies”.</p>
+        <span class="link">Baca selengkapnya →</span>
+      </article>
+      <article class="card" data-gunung="bromo">
+        <h3>Gunung Bromo</h3>
+        <p>Lautan pasir & golden hour ikonik.</p>
+        <span class="link">Baca selengkapnya →</span>
+      </article>
+      <article class="card" data-gunung="merapi">
+        <h3>Gunung Merapi</h3>
+        <p>Ikon Yogyakarta dengan jalur menantang.</p>
+        <span class="link">Baca selengkapnya →</span>
+      </article>
+      <article class="card" data-gunung="semeru">
+        <h3>Gunung Semeru</h3>
+        <p>Puncak tertinggi di Pulau Jawa.</p>
+        <span class="link">Baca selengkapnya →</span>
+      </article>
+      <article class="card" data-gunung="rinjani">
+        <h3>Gunung Rinjani</h3>
+        <p>Megah dengan Danau Segara Anak.</p>
+        <span class="link">Baca selengkapnya →</span>
+      </article>
+    </section>
+
+    <!-- HALAMAN ARTIKEL (DINAMIS) -->
+    <section id="halamanArtikel" class="article-page" hidden>
+      <h2 id="judulGunung"></h2>
+      <img id="gambarGunung" class="article-img" src="" alt="">
+      <p id="isiGunung1"></p>
+      <p id="isiGunung2"></p>
+      <button class="btn" id="btnKembali">← Kembali</button>
+    </section>
+
+    <!-- FORM KONTAK -->
+    <section id="kontak" class="contact">
+      <h2>Kontak Kami</h2>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="nama@domain.com" required />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan..." required></textarea>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <button class="btn" type="submit">Kirim</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Simple Nature</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
